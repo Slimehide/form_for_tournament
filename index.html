@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10th Annual UF BCN SF Club Offshore Fishing Tournament — Entry Form</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero__inner">
+            <span class="hero__eyebrow">10<sup>th</sup> Annual</span>
+            <h1 class="hero__title">UF BCN South Florida Club<br>Offshore Fishing Tournament</h1>
+            <p class="hero__subtitle"><em>Benefiting</em> M.E. Rinker, Sr. School of Construction Management</p>
+            <div class="hero__info">
+                <div class="hero__info-item">
+                    <strong>Captains Party</strong>
+                    <span>Wednesday, June 17<sup>th</sup>, 2026</span>
+                </div>
+                <div class="hero__info-item">
+                    <strong>Tournament</strong>
+                    <span>Friday, June 19<sup>th</sup>, 2026</span>
+                </div>
+                <div class="hero__info-item">
+                    <strong>Location</strong>
+                    <span>Sands Harbor Resort &amp; Marina, Pompano Beach, FL 33062</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="form-heading">Tournament Entry Form</h2>
+            <p class="form-subheading">Complete the form below to register your boat and crew.<br>Entry deadline: <strong>05/15/2026</strong></p>
+
+            <form id="tournamentForm" class="form" novalidate>
+
+                <div class="hp" aria-hidden="true">
+                    <label for="hp_url">Website URL</label>
+                    <input type="text" name="hp_url" id="hp_url" tabindex="-1" autocomplete="off">
+                </div>
+
+                <fieldset class="form__section">
+                    <legend class="form__legend">Entry Information</legend>
+
+                    <div class="form__group">
+                        <label class="form__label" for="companyName">
+                            Company / Team Name <span class="req">*</span>
+                        </label>
+                        <input type="text" class="form__input" id="companyName" name="companyName" placeholder="Your company or team name" required>
+                        <span class="form__error">Please enter a company or team name</span>
+                    </div>
+
+                    <div class="entry-block">
+                        <div class="entry-block__header">
+                            <span class="entry-block__name">Tournament Entry</span>
+                            <span class="entry-block__price">$1,500 <small>each</small></span>
+                        </div>
+                        <small class="entry-block__desc">Boat entry inclusive of Captain and up to 6 anglers</small>
+                        <div class="entry-block__controls">
+                            <div class="stepper" id="entryStepper">
+                                <button type="button" class="stepper__btn stepper__btn--minus" aria-label="Decrease">&#8722;</button>
+                                <span class="stepper__value">1</span>
+                                <button type="button" class="stepper__btn stepper__btn--plus" aria-label="Increase">+</button>
+                            </div>
+                            <span class="entry-block__total" id="entryTotal">$1,500</span>
+                        </div>
+                    </div>
+
+                    <div class="form__divider">Sponsorships <small>(Optional)</small></div>
+
+                    <div id="sponsorshipRows"></div>
+
+                    <button type="button" class="add-btn" id="addSponsorshipBtn">
+                        <span class="add-btn__icon">+</span>
+                        Add Sponsorship
+                    </button>
+                </fieldset>
+
+                <div id="crewBlocks"></div>
+
+                <div class="form__summary">
+                    <h3 class="form__summary-title">Order Summary</h3>
+                    <div id="summaryBody"></div>
+                    <div class="form__summary-row form__summary-row--total">
+                        <span>TOTAL</span>
+                        <span id="summaryTotal">$1,500</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="form__submit" id="submitBtn">
+                    Submit Entry Form
+                </button>
+
+                <p class="form__note">
+                    By submitting, you agree to the tournament rules and indemnity clause.
+                    Payment via check payable to <strong>UF Foundation</strong> is required to complete registration.
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <div class="modal" id="successModal">
+        <div class="modal__content">
+            <div class="modal__icon">&#10003;</div>
+            <h2 class="modal__title">Entry Submitted!</h2>
+            <p class="modal__text">Your tournament entry has been received. Please mail payment via check payable to <strong>UF Foundation</strong> to complete registration.</p>
+            <button class="modal__btn" id="modalClose">Close</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
